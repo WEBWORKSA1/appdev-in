@@ -1,0 +1,152 @@
+[
+ {
+  "tip": "Write a one-page brief before you ask anyone for a quote — it doubles the quality of the answers.",
+  "u": "guides/hire-app-developer.html",
+  "l": "Hiring checklist"
+ },
+ {
+  "tip": "Test on a ₹8,000 Android phone. That's what much of India actually uses.",
+  "u": "tools/launch-checklist.html",
+  "l": "Launch checklist"
+ },
+ {
+  "tip": "Budget 15–25% of your build cost every year for maintenance.",
+  "u": "guides/app-development-cost.html",
+  "l": "Cost guide"
+ },
+ {
+  "tip": "Your first two screenshots are your real store listing. Lead with the benefit, not the login screen.",
+  "u": "guides/app-store-optimization.html",
+  "l": "ASO guide"
+ },
+ {
+  "tip": "On iOS, don't put spaces after commas in the keyword field — that's wasted characters.",
+  "u": "tools/aso-optimizer.html",
+  "l": "ASO optimizer"
+ },
+ {
+  "tip": "Put your app in a store account your company owns, never your developer's.",
+  "u": "guides/publish-app-google-play.html",
+  "l": "Publishing on Play"
+ },
+ {
+  "tip": "Add crash reporting and analytics in the first sprint, not the last.",
+  "u": "guides/mvp-guide.html",
+  "l": "MVP guide"
+ },
+ {
+  "tip": "If users can create an account, both stores expect them to be able to delete it too.",
+  "u": "guides/app-security-checklist.html",
+  "l": "Security checklist"
+ },
+ {
+  "tip": "Store tokens in the Keychain or Keystore — never in plain shared preferences.",
+  "u": "guides/app-security-checklist.html",
+  "l": "Security checklist"
+ },
+ {
+  "tip": "Recruit closed testers early: new Google Play personal accounts need a closed test before production.",
+  "u": "guides/publish-app-google-play.html",
+  "l": "Publishing on Play"
+ },
+ {
+  "tip": "Annual subscription plans usually retain better than monthly ones.",
+  "u": "guides/app-monetization.html",
+  "l": "Monetization guide"
+ },
+ {
+  "tip": "Interview ten target users before writing a single line of code.",
+  "u": "guides/validate-app-idea.html",
+  "l": "Validate your idea"
+ },
+ {
+  "tip": "Read 1–3 star reviews of competing apps — they're a free list of unmet needs.",
+  "u": "guides/validate-app-idea.html",
+  "l": "Validate your idea"
+ },
+ {
+  "tip": "Cross-platform frameworks usually save 25–40% compared with two native apps.",
+  "u": "guides/native-vs-cross-platform.html",
+  "l": "Native vs cross-platform"
+ },
+ {
+  "tip": "Ask every vendor for an hours-by-feature breakdown — it's the only fair way to compare quotes.",
+  "u": "tools/app-cost-calculator.html",
+  "l": "Cost calculator"
+ },
+ {
+  "tip": "Pay against milestones you can see working, not against calendar dates.",
+  "u": "guides/hire-app-developer.html",
+  "l": "Hiring checklist"
+ },
+ {
+  "tip": "A PWA can be live today and updated in seconds — no store review needed.",
+  "u": "guides/progressive-web-apps.html",
+  "l": "PWA guide"
+ },
+ {
+  "tip": "Use a staged rollout (10% → 50% → 100%) for every production release.",
+  "u": "guides/publish-app-google-play.html",
+  "l": "Publishing on Play"
+ },
+ {
+  "tip": "Keep icons free of text — it's unreadable at 40 pixels.",
+  "u": "tools/app-icon-generator.html",
+  "l": "Icon generator"
+ },
+ {
+  "tip": "Ask for app reviews after a success moment, using the official in-app review APIs.",
+  "u": "guides/app-store-optimization.html",
+  "l": "ASO guide"
+ },
+ {
+  "tip": "Hard-coded API keys in an app binary can be extracted. Keep secrets on the server.",
+  "u": "guides/app-security-checklist.html",
+  "l": "Security checklist"
+ },
+ {
+  "tip": "Freeze scope for each sprint. Mid-sprint changes are the most expensive hours in any project.",
+  "u": "guides/app-development-cost.html",
+  "l": "Cost guide"
+ },
+ {
+  "tip": "Your MVP needs one success metric, written down before the build starts.",
+  "u": "guides/mvp-guide.html",
+  "l": "MVP guide"
+ },
+ {
+  "tip": "Support at least two Indian languages and you can reach far more first-time smartphone users.",
+  "u": "contests.html",
+  "l": "This month's challenge"
+ },
+ {
+  "tip": "Choose Flutter or React Native based on your team's skills, not on benchmark headlines.",
+  "u": "guides/flutter-vs-react-native.html",
+  "l": "Flutter vs React Native"
+ },
+ {
+  "tip": "A privacy policy URL is required by both stores for most apps. Draft one in minutes.",
+  "u": "tools/privacy-policy-generator.html",
+  "l": "Privacy policy generator"
+ },
+ {
+  "tip": "Freelancers: you have about 1,200 billable hours a year, not 2,080. Price accordingly.",
+  "u": "tools/freelancer-rate-calculator.html",
+  "l": "Rate calculator"
+ },
+ {
+  "tip": "Name your app something people can spell after hearing it once.",
+  "u": "tools/app-name-generator.html",
+  "l": "Name generator"
+ },
+ {
+  "tip": "Check framework release notes monthly — store SDK deadlines arrive every year.",
+  "u": "releases.html",
+  "l": "Release tracker"
+ },
+ {
+  "tip": "Use TestFlight before App Store submission; external beta review is usually quick.",
+  "u": "guides/publish-app-app-store.html",
+  "l": "Publishing on the App Store"
+ }
+]
