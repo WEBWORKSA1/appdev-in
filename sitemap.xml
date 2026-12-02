@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://appdev.in/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
+<url><loc>https://appdev.in/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
 <url><loc>https://appdev.in/about.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://appdev.in/advertise.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://appdev.in/careers.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
@@ -24,10 +24,10 @@
 <url><loc>https://appdev.in/guides/publish-app-google-play.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://appdev.in/guides/validate-app-idea.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://appdev.in/learn.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-<url><loc>https://appdev.in/news.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+<url><loc>https://appdev.in/news.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://appdev.in/partners.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://appdev.in/privacy.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
-<url><loc>https://appdev.in/releases.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+<url><loc>https://appdev.in/releases.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://appdev.in/support.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://appdev.in/terms.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
 <url><loc>https://appdev.in/tools/app-cost-calculator.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
@@ -42,5 +42,5 @@
 <url><loc>https://appdev.in/tools/store-screenshot-checker.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://appdev.in/tools/tech-stack-picker.html</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://appdev.in/trademark.html</loc><lastmod>2026-11-30</lastmod><priority>0.5</priority></url>
-<url><loc>https://appdev.in/videos.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+<url><loc>https://appdev.in/videos.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 </urlset>
