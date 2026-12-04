@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T08:17:51+00:00",
+ "updated": "2026-12-04T21:28:53+00:00",
  "releases": [
+  {
+   "name": "Reanimated",
+   "repo": "software-mansion/react-native-reanimated",
+   "version": "4.8.1",
+   "url": "https://github.com/software-mansion/react-native-reanimated/releases/tag/4.8.1",
+   "date": "2026-12-04T10:53:48+00:00",
+   "cat": "Library"
+  },
   {
    "name": "Capacitor",
    "repo": "ionic-team/capacitor",
@@ -56,14 +64,6 @@
    "url": "https://github.com/swiftlang/swift/releases/tag/swift-6.4.3-RELEASE",
    "date": "2026-11-20T19:07:12+00:00",
    "cat": "Language"
-  },
-  {
-   "name": "Reanimated",
-   "repo": "software-mansion/react-native-reanimated",
-   "version": "4.8.0",
-   "url": "https://github.com/software-mansion/react-native-reanimated/releases/tag/4.8.0",
-   "date": "2026-11-19T16:38:53+00:00",
-   "cat": "Library"
   },
   {
    "name": "Flutter",
